@@ -37,8 +37,8 @@ function AddProducts() {
         {/* two divs */}
        <div className='grid grid-cols-4 gap-4'>
          {/* First Div */}
-         <div className='col-span-1'></div>
-        <div className='col-span-2'>
+         <div className='col-span'></div>
+        <div className='col-span-4'>
             <div className='shadow h-fit p-3'>
                 <div className='flex items-center gap-2'>
                     <div className='w-fit bg-purple-200 p-2 rounded'>
@@ -74,9 +74,9 @@ function AddProducts() {
                         <option value="4">4</option>
                         <option value="5">5</option>
                     </select>
-                    <div className='flex justify-between mt-10'>
-                        <button className='bg-gray-300 px-5 font-medium py-1.5 rounded cursor-pointer'>Reset</button>
-                        <button onClick={()=>handleAddProducts(data)} className='bg-purple-700 text-white cursor-pointer px-5 font-medium py-1.5 rounded flex items-center gap-2'><FiPlusCircle/> Product</button>
+                    <div className='flex justify-between mt-10 flex-wrap'>
+                        <button className='bg-gray-300 px-5 font-medium py-1.5 rounded cursor-pointer mt-2'>Reset</button>
+                        <button onClick={()=>handleAddProducts(data)} className='bg-purple-700 text-white cursor-pointer px-5 font-medium py-1.5 rounded flex items-center gap-2 mt-2'><FiPlusCircle/> Product</button>
                     </div>
                 </form>
             </div>
